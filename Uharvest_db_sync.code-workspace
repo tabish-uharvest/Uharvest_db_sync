@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../uharvest_vendingm_service"
+		},
+		{
+			"path": "../uharvest_vendingm_ui"
+		}
+	]
+}
